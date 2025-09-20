@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.CALL_PHONE" />
+    <uses-permission android:name="android.permission.SEND_SMS" />
+
+    <application
+        android:allowBackup="false"
+        android:fullBackupContent="true"
+        android:icon="@drawable/icon"
+        android:label="Smart Attendance"
+        android:roundIcon="@drawable/icon"
+        android:supportsRtl="true"
+        android:theme="@style/AppTheme"
+        tools:replace="android:allowBackup">
+        <activity android:name=".info.InfoActivity" />
+        <activity android:name=".teacher.TeacherProfileActivity" />
+        <activity android:name=".teacher.AttendanceActivity" />
+        <activity android:name=".admin.AdminProfileActivity" />
+        <activity
+            android:name=".splash.SplashScreenActivity"
+            android:theme="@style/SplashScreenTheme">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity android:name=".student.StudentProfileActivity" />
+        <activity android:name=".teacher.StudentsListActivity" />
+        <activity android:name=".student.StudentHomeActivity" />
+        <activity android:name=".student.StudentRegisterActivity" />
+        <activity android:name=".student.StudentLoginActivity" />
+        <activity android:name=".teacher.TeacherHomeActivity" />
+        <activity android:name=".teacher.TeacherRegisterActivity" />
+        <activity android:name=".teacher.TeacherLoginActivity" />
+        <activity android:name=".admin.AdminHomeActivity" />
+        <activity android:name=".admin.AdminLoginActivity" />
+        <activity android:name=".admin.AdminRegisterActivity" />
+        <activity android:name=".home.HomeActivity" />
+    </application>
+
+</manifest>
